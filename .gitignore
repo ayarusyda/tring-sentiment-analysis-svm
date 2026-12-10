@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Generated data and model outputs (review before committing)
+ulasan_tring_raw.csv
+ulasan_tring_preprocessed.csv
+perbandingan_unigram_bigram.csv
+*.joblib
+*.pkl
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,12 @@
+google-play-scraper
+pandas
+numpy
+requests
+tqdm
+nltk
+PySastrawi
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+scipy
